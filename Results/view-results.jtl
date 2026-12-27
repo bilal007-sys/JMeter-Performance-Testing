@@ -1,0 +1,52 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798306025560,61611,Login & Account - Bilal,200,"Number of samples in transaction : 2, number of failing samples : 2",Thread Group - Login (Bilal) 2-1,,false,,1007668,2316,1,3,null,0,1075,783
+1798306025564,31874,Login - Bilal,200,OK,Thread Group - Login (Bilal) 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[200]]]
+
+****** comparison: [[[302]]]
+
+/",503085,598,1,3,https://preview.q36-5.com/de-de/account/login,2106,0,783
+1798306058473,29737,Account - Bilal,200,OK,Thread Group - Login (Bilal) 2-1,text,false,Test failed: text expected to contain /bilal.shahzad@tincx.com/,504583,1718,1,3,https://preview.q36-5.com/de-de/account/login?redirectTo=frontend.account.home.page&redirectParameters=%7B%22_noStore%22:true%7D,406,0,0
+1798306058473,406,Account - Bilal-0,302,Found,Thread Group - Login (Bilal) 2-1,text,true,,2124,557,1,3,https://preview.q36-5.com/de-de/account,406,0,0
+1798306058880,29330,Account - Bilal-1,200,OK,Thread Group - Login (Bilal) 2-1,text,true,,502459,1161,1,3,https://preview.q36-5.com/de-de/account/login?redirectTo=frontend.account.home.page&redirectParameters=%7B%22_noStore%22:true%7D,1131,0,0
+1798306025633,287056,"Home, PDP, Catalog, News, Whole site flow 1 | Bilal",200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group - Checkout (Bilal) 3-1,,true,,5103856,4265,1,2,null,0,9213,4325
+1798306025638,43913,Home - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,618871,453,1,3,https://preview.q36-5.com/de-de/,3202,0,696
+1798306069553,243143,Run complete flow 1 - Bilal,200,"Number of samples in transaction : 6, number of failing samples : 0",Thread Group - Checkout (Bilal) 3-1,,true,,4484985,3812,1,2,null,0,9207,3629
+1798306071628,77087,Random category page - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,1297669,482,1,2,https://preview.q36-5.com/de-de/damen/?order=release-date&p=4,5339,0,0
+1798306152291,32105,Random country outlet - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,475498,473,1,2,https://preview.q36-5.com/de-de/c/countries/belgien/,3128,0,1309
+1798306184398,46087,Random PDP - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,593119,965,1,2,https://preview.q36-5.com/de-de/radschuhe/gravel-schuhe/,1089,0,0
+1798306184398,1089,Random PDP - Bilal-0,301,Moved Permanently,Thread Group - Checkout (Bilal) 3-1,text,true,,1877,488,1,2,https://preview.q36-5.com/de-de/shop/unique-adventure-schuhe-weiss/,1089,0,0
+1798306185488,44997,Random PDP - Bilal-1,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,591242,477,1,2,https://preview.q36-5.com/de-de/radschuhe/gravel-schuhe/,1591,0,0
+1798306230486,29921,Random News - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,535650,950,1,2,https://preview.q36-5.com/de-de/c/jacken-guide-damen/,4218,0,2320
+1798306230486,4218,Random News - Bilal-0,301,Moved Permanently,Thread Group - Checkout (Bilal) 3-1,text,true,,522,476,1,2,https://preview.q36-5.com/de-de/c/womens-jackets-guide/,4218,0,2320
+1798306234704,25703,Random News - Bilal-1,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,535128,474,1,2,https://preview.q36-5.com/de-de/c/jacken-guide-damen/,1500,0,0
+1798306262425,25704,Random Link - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,514929,461,1,2,https://preview.q36-5.com/de-de/c/about/,2418,0,0
+1798306289657,32239,Random search - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,1068120,481,1,2,https://preview.q36-5.com/de-de/search?search=cycling%20team,4870,0,0
+1798306025633,291980,"Home, PDP, Catalog, News, Whole site flow 1 | User 1",200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group - Visit (User 1) 1-1,,true,,5462749,3840,1,2,null,0,5356,2564
+1798306025638,28906,Home - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,618872,453,1,3,https://preview.q36-5.com/de-de/,5398,0,1937
+1798306054547,263074,Run complete flow 1 - User 1,200,"Number of samples in transaction : 6, number of failing samples : 0",Thread Group - Visit (User 1) 1-1,,true,,4843877,3387,1,2,null,0,5349,627
+1798306056547,82702,Random category page - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,1327765,483,1,2,https://preview.q36-5.com/de-de/herren/?order=release-date&p=3,4489,0,0
+1798306139273,24139,Random country outlet - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,574420,464,1,2,https://preview.q36-5.com/de-de/c/haendler/,4548,0,327
+1798306164472,82244,Random PDP - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,1231443,972,1,2,https://preview.q36-5.com/de-de/herren/radbekleidung/sale/40-off/,382,0,0
+1798306164472,382,Random PDP - User 1-0,301,Moved Permanently,Thread Group - Visit (User 1) 1-1,text,true,,1920,486,1,2,https://preview.q36-5.com/de-de/shop/unique-rennradschuhe-silber/,382,0,0
+1798306164854,81862,Random PDP - User 1-1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,1229523,486,1,2,https://preview.q36-5.com/de-de/herren/radbekleidung/sale/40-off/,3123,0,0
+1798306246717,21593,Random News - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,491437,508,1,2,https://preview.q36-5.com/de-de/c/cycling-cleats-how-to-set-up-cleats-on-cycling-shoes/,1655,0,300
+1798306269406,22212,Random Link - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,483936,476,1,2,https://preview.q36-5.com/de-de/c/kontaktieren-sie-uns/,1132,0,0
+1798306292777,30184,Random search - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,734876,484,1,2,https://preview.q36-5.com/de-de/search?search=gregarius%20clima,6661,0,0
+1798306322978,1,Debug Sampler - User 1,200,OK,Thread Group - Visit (User 1) 1-1,text,true,,600,0,1,2,null,0,0,0
+1798306322921,61746,Add to cart 1 - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,1291001,2771,1,1,https://preview.q36-5.com/de-de/,2638,0,1883
+1798306322921,2638,Add to cart 1 - Bilal-0,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,1852,1381,1,1,https://preview.q36-5.com/de-de/checkout/line-item/add,2638,0,1883
+1798306325559,24827,Add to cart 1 - Bilal-1,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,668559,471,1,1,https://preview.q36-5.com/de-de/checkout/offcanvas,961,0,0
+1798306350385,697,Add to cart 1 - Bilal-2,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,1721,466,1,1,https://preview.q36-5.com/de-de/checkout/cart,697,0,0
+1798306351082,33584,Add to cart 1 - Bilal-3,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,618869,453,1,1,https://preview.q36-5.com/de-de/,1836,0,0
+1798306385925,35344,Add to cart 2 - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,1291002,2292,1,1,https://preview.q36-5.com/de-de/,2313,0,1631
+1798306385925,2313,Add to cart 2 - Bilal-0,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,1852,902,1,1,https://preview.q36-5.com/de-de/checkout/line-item/add,2313,0,1631
+1798306388238,22641,Add to cart 2 - Bilal-1,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,668559,471,1,1,https://preview.q36-5.com/de-de/checkout/offcanvas,724,0,0
+1798306410878,571,Add to cart 2 - Bilal-2,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,1721,466,1,1,https://preview.q36-5.com/de-de/checkout/cart,571,0,0
+1798306411449,9819,Add to cart 2 - Bilal-3,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,618870,453,1,1,https://preview.q36-5.com/de-de/,1385,0,0
+1798306421270,9861,Cart - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,620592,919,1,1,https://preview.q36-5.com/de-de/,991,0,0
+1798306421270,992,Cart - Bilal-0,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,1721,466,1,1,https://preview.q36-5.com/de-de/checkout/cart,991,0,0
+1798306422262,8869,Cart - Bilal-1,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,618871,453,1,1,https://preview.q36-5.com/de-de/,1414,0,0
+1798306432459,397,Checkout - Bilal,302,Found,Thread Group - Checkout (Bilal) 3-1,text,true,,1816,469,1,1,https://preview.q36-5.com/de-de/checkout/confirm,397,0,0
+1798306432856,1,Debug Sampler - Bilal,200,OK,Thread Group - Checkout (Bilal) 3-1,text,true,,564,0,1,1,null,0,0,0
